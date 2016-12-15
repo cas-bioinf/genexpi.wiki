@@ -36,12 +36,12 @@ For more information on Cytoscape and OpenCL, visit http://manual.cytoscape.org/
         [[img/example-network.png]]
     2. Run the Genexpi wizard, which you can find at ```Apps -> Genexpi -> Genexpi wizard```.
         
-        [[img/wizard-menu]]
+        [[img/wizard-menu.png]]
     3. The first step of the wizard appears, asking for the time series data. We do not have the data in the session yet (hence the empty choice), 
         so we need to import the time series. We have a .TSV file se we choose the appropriate option. (SOFT files are the format used by Gene expression omnibus).
         If you have a SOFT file, the steps are almost the same, for more details, check out the [SOFT-file tutorial of Cy-dataseries plugin](https://github.com/martincerny/cy-dataseries/wiki/SOFT-example).  
 
-        [[img/step1-import]]
+        [[img/step1-import.png]]
 
     4. This shows the import dialog. Since the data is already nicely formatted (time points in the header, each row starts with the name of the gene), there is little we need to change,
         we only set the name of the imported series. We'll go with "Expression":
