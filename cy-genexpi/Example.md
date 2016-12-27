@@ -48,7 +48,7 @@ For more information on Cytoscape and OpenCL, visit http://manual.cytoscape.org/
 
         [[img/import-dialog.png]]
 
-        More details on importing time series and how to use the other options on the import dialog to import a wide range of file formats can be found in the [documentation for Cy-dataseries plugin](https://github.com/martincerny/cy-dataseries/wiki).
+        More details on importing time series and how to use the other options on the import dialog to import a wide range of file formats can be found in the [documentation for Cy-dataseries plugin](https://github.com/martincerny/cy-dataseries/wiki). Also note that if the data are in log2 ration, they should be exponentiated before use with Genexpi.
 
     5. We are now asked to describe how the time series maps to the nodes in the network. Once again, we can keep the defaults (create a new column "Expression" in the node table 
         and match the gene names used in the time series with the "name" column in the node table):
