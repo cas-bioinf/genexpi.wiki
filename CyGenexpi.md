@@ -1,9 +1,17 @@
 CyGenexpi is a [Cytoscape](http://www.cytoscape.org) plugin for validating/inferring genetic networks from time series expression data. It is based on a ordinary differential equation (ODE) model of gene regulation published in [Vohradský J., 2001](https://www.ncbi.nlm.nih.gov/pubmed/11259403).
 
 # Installation
-If you already have Cytoscape (version 3.4+) you can get CyGenexpi from within Cytoscape through ```Menu```. You can also [download a complete package](http://popelka.ms.mff.cuni.cz/~cerny/cytoscape_genexpi.zip) (Unix and Win) of Cytoscape with CyGenexpi preinstalled. Simply unpack the file and run cytoscape.bat (Win) or cytoscape.sh (Unix). 
+Cytoscape and by extension CyGenexpi require 64bit system with [Java 1.8 or later, 64bit](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
 
-Cytoscape requires [Java 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
+* **Method 1: Via Cytoscape.** If you already have Cytoscape (version 3.4+) you can get CyGenexpi from within Cytoscape through ```Apps -> App Manager```, and search for "CyGenexpi". 
+
+* **Method 2: Standalone package.** You can also download a complete package of Cytoscape with CyGenexpi preinstalled.
+  * [Windows Installer](https://github.com/martincerny/genexpi/releases/download/v1.1.0/cytoscape-3.4.0-genexpi-windows-sfx.exe)
+  * [Windows ZIP](https://github.com/martincerny/genexpi/releases/download/v1.1.0/cytoscape-3.4.0-genexpi-windows.zip)
+  * [Linux/Mac TAR/GZ](https://github.com/martincerny/genexpi/releases/download/v1.1.0/cytoscape-3.4.0-genexpi-linux.tar.gz)
+  
+  For the archive distributions, simply unpack the file and run cytoscape.bat (Win) or cytoscape.sh (Unix). 
+  
 
 # Usage
 Is best shown by an [[Example]].
