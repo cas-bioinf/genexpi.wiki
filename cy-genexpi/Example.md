@@ -15,18 +15,8 @@ The example presented here is constrained to a small fragment of a regulatory ne
 with networks of hundreds or thousands of regulations (depending on the actual hardware used).
 
 ##Prerequisities
-A prerequisity for using Genexpi is an OpenCL-capable device. A modern GPU is recommended, but Genexpi OpenCL is also supported by all recent processors as well as Xeon Phi cards.
-To check that your computer has an OpenCL device, open ```Edit -> Preferences -> OpenCL Settings...``` which displays a list of available devices:
-
-[[img/opencl-settings.png]]
-
-If the list is empty or you do not see the hardware you want to use:
-  * For GPUs, try updating your device driver
-  * For CPUs (the usual processors), you need to install specific drivers. As of 2016-10-10, drivers for Intel CPUs can be downloaded at http://software.intel.com/en-us/articles/opencl-drivers - look for “runtime-only”. AMD’s drivers can be found at http://support.amd.com/en-us/kb-articles/Pages/OpenCL2-Driver.aspx.
-
-Cytoscape may need to be restarted to "see" a new OpenCL device.  
-
-For more information on Cytoscape and OpenCL, visit http://manual.cytoscape.org/en/latest/Cytoscape_and_OpenCL_GPU.html 
+A prerequisity for using Genexpi is an OpenCL-capable device. A modern GPU is recommended, but OpenCL is also supported by all recent processors as well as Xeon Phi cards.
+See [[Configuration]] for further details. Configuration dialog is also shown the first time you use any OpenCL-dependent feature of Genexpi.
 
 ##Let's do this
 
