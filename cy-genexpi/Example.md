@@ -1,4 +1,4 @@
-#Example usage of CyGenexpi
+# Example usage of CyGenexpi
 
 To follow this example, download the [[example data|exampleData.zip]]. 
 It contains a Cytoscape session with a small fragment of B. subtilis regulatory network (file "example1.cys") 
@@ -6,7 +6,7 @@ from (Arrieta-Ortiz et al. 2015, [original source](http://msb.embopress.org/cont
 and expression time series collected during germination (file "B.subtilis-germination (GSE6865).tsv"; 
 from Keijser, B.J. et al. 2007, [original source](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE6865)).
 
-##The big picture
+## The big picture
 In a typical usage of Genexpi, we have a base network of possible regulations (e.g., from an ChIP-seq experiment or from literature)
 and we want to determine, which of the regulations are supported by time series expression data (e.g., micro array or RNA-seq).
 To do so, Genexpi tries to fit a simplified, but biologically plausible model of each regulation. 
@@ -14,11 +14,11 @@ To do so, Genexpi tries to fit a simplified, but biologically plausible model of
 The example presented here is constrained to a small fragment of a regulatory network to be concise, but Genexpi works quickly (below 1 minute) 
 with networks of hundreds or thousands of regulations (depending on the actual hardware used).
 
-##Prerequisities
+## Prerequisities
 A prerequisity for using Genexpi is an OpenCL-capable device. A modern GPU is recommended, but OpenCL is also supported by all recent processors as well as Xeon Phi cards.
 See [[Configuration]] for further details. Configuration dialog is also shown the first time you use any OpenCL-dependent feature of Genexpi.
 
-##Let's do this
+## Let's do this
 
   1. Preparing data
     1. Open the example session (example1.cys) in Cytoscape, the network fragment we will work with looks like this:
@@ -111,7 +111,7 @@ See [[Configuration]] for further details. Configuration dialog is also shown th
         * green/light green: good fit/questionable fit
         * gray - dotted: predicted, but not fitted.
       
-##Interpreting the results
+## Interpreting the results
 
 The results, unfortunately, cannot say much about the suspected regulations that were excluded from predictions. There are 3 possible reasons for a regulation to be excluded 
   * the regulator had flat profile (no change). We simply do not have sufficent resolution for regulator data to say anything.
