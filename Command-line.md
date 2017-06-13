@@ -1,4 +1,7 @@
-# Selecting OpenCL device
+# Using Genexpi from the command line
+As of 1.3.0 inference is fully accessible from command line, but fit evaluation is not.
+
+## Selecting OpenCL device
 There are two methods to choose an OpenCL device for use with Genexpi. You can either pass `-cpu` or `-gpu` flags to indicate you prefer computation on the CPU/GPU respectively. Alternatively you can first run
 
     java -jar genexpi-standalone.jar --list-devices
@@ -37,14 +40,14 @@ Note that the names_file and profiles_file can be reused across multiple invocat
 
 You can test Genexpi command line with a set of [[sample input files|commandLineExample.zip]].
 
-# Understanding output
+## Understanding output
 
 The output file (created automatically or specified via the `--output-file` parameter) is a CSV file with header, containing one row for each task. The columns correspond to the target gene, regulators (if any), parameters of the best fitted model and the residual error of the best fitted model.
 
 * For the `NoRegulator` model, the parameters are _synthesis_ and _decay_
 * For the `Additive` model, the parameters are _k1_ (maximal synthesis), _k2_ (decay rate), _b_ (bias of the regulator function) and _w1_ ... _wN_ weights of individual regulators. (If only one regulator is present, the parameter is simply _w_).
 
-# Other options
+## Other options
 
 Here is a copy of the help included in the program:
 
