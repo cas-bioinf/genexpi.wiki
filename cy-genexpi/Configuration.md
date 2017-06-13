@@ -21,7 +21,7 @@ While GPUs will run Genexpi the fastest,
 using a GPU connected to a display is discouraged as it interferes with the operating system (OS) and may cause your computer to freeze and/or the computations
 to be reset by the operating system.
 If you really want to use a GPU connected to a display, check "Prevent full occupation", which tries to keep the GPU available to the OS at the cost of reduced performance.
-On Windows, you may instead disable (TDR - Timeout detection and recovery)[https://msdn.microsoft.com/en-us/library/windows/hardware/ff569918(v=vs.85).aspx] (expert only). 
+On Windows, you may instead disable [TDR - Timeout detection and recovery](https://msdn.microsoft.com/en-us/library/windows/hardware/ff569918(v=vs.85).aspx) (expert only). 
 
 If the list is empty or you do not see the hardware you want to use:
   * For GPUs, try updating your device driver
