@@ -1,5 +1,5 @@
 # Using Genexpi from the command line
-As of 1.3.0 inference is fully accessible from command line, but fit evaluation is not.
+As of 1.3.0 inference is fully accessible from command line, but fit evaluation is not. You can download the command-line version from the [releases page](https://github.com/cas-bioinf/genexpi/releases).
 
 ## Selecting OpenCL device
 There are two methods to choose an OpenCL device for use with Genexpi. You can either pass `-cpu` or `-gpu` flags to indicate you prefer computation on the CPU/GPU respectively. Alternatively you can first run
