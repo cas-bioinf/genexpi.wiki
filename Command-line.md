@@ -1,5 +1,5 @@
 # Using Genexpi from the command line
-As of 1.3.0 inference is fully accessible from command line, but fit evaluation is not. You can download the command-line version from the [releases page](https://github.com/cas-bioinf/genexpi/releases).
+As of 1.3.0 inference is fully accessible from command line, but fit evaluation is not. You can download the command-line version from the [releases page](https://github.com/cas-bioinf/genexpi/releases). The command line version is also the one used from the (slightly hacky) [Matlab interface](https://bitbucket.org/martinmodrak/genenetworks/)
 
 ## Selecting OpenCL device
 There are two methods to choose an OpenCL device for use with Genexpi. You can either pass `-cpu` or `-gpu` flags to indicate you prefer computation on the CPU/GPU respectively. Alternatively you can first run
@@ -35,6 +35,7 @@ The three input files to Genexpi command line are:
 3. *tasks_file* Uses the names given in names_file to describe which inferences should be made. The contents depends on the model used:
   a. `NoRegulator` model: One gene name per line - those genes are tested for the constant synthesis model.
   b. `Additive` model: A CSV file without headers. Each line represents a task, the first column contains the target gene, the rest of the columns contain the regulators. The number of columns has to be ```num_regulators + 1```.
+  c. `Cooperative` model: A CSV file without headers. Each line represents a task, the first column contains the target gene, the two next columns contain names of genes that form a complex regulating the target (the file has to have exactly 3 columns).
 
 Note that the names_file and profiles_file can be reused across multiple invocations with different model and tasks.
 
@@ -46,6 +47,7 @@ The output file (created automatically or specified via the `--output-file` para
 
 * For the `NoRegulator` model, the parameters are _synthesis_ and _decay_
 * For the `Additive` model, the parameters are _k1_ (maximal synthesis), _k2_ (decay rate), _b_ (bias of the regulator function) and _w1_ ... _wN_ weights of individual regulators. (If only one regulator is present, the parameter is simply _w_).
+* For the `Cooperative` model, the parameters are _k1_ (maximal synthesis), _k2_ (decay rate), _b_ (bias of the regulator function), _w_ (weight of regulatoin) and _eq_ (equilibrium constant for the regulator complex).
 
 ## Other options
 
@@ -68,8 +70,8 @@ Here is a copy of the help included in the program:
                                       Squared], default is Squared
      -ldev,--list-devices             List all available OpenCL devices
      -m,--model <arg>                 Use given regulatory model. One of
-                                      [NoRegulator, Additive], default is
-                                      additive.
+                                      [NoRegulator, Additive, Cooperative], 
+                                      default is additive.
         --method <arg>                Use given optimization method. One of
                                       [Annealing]
      -n,--num-iterations <arg>        Use given number of iterations, default
